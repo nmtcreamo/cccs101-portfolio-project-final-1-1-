@@ -73,12 +73,12 @@
           <section class="card card--lg surface-card">
             <h2 class="heading-md">Carry Bits &amp; Input Validation</h2>
             <p class="body-md">
-              Binary addition propagates carry bits from right to left across fixed bit widths, while variables and conditional statements enforce data integrity by checking that a binary input contains only <code class="inline-code">0</code>s and <code class="inline-code">1</code>s, has exactly 8 bits, and falls within the signed 8-bit range (<code class="inline-code">-128</code> to <code class="inline-code">127</code>).
+              Binary addition propagates carry bits from right to left across fixed bit widths, while variables and conditional statements checks the binary value. The Idea here would be to use the binary value of an Item to  validate a data. The binary key would serve as the key/password to perform a specific command.
             </p>
             <ul class="bullet-list body-md text-muted">
-              <li><strong>Character check:</strong> Conditional loops verify every character is either <code class="inline-code">0</code> or <code class="inline-code">1</code>.</li>
+              <li><strong>check: Have a function to check every character is either 0 to 1. Bit-width check: Use a length validation to confirm that the string has exactly 8 bits before conversion</li>
               <li><strong>Bit-width check:</strong> Length validation confirms the string has exactly 8 bits before conversion.</li>
-              <li><strong>Range check:</strong> Bounds checks ensure signed values stay within <code class="inline-code">-128</code> to <code class="inline-code">127</code> for reliable input handling.</li>
+              <li><strong>Range check:</strong> Have a function to check  or ensure signed values stay within  -128 to 127 for reliable data .</li>
             </ul>
           </section>
         </main>
