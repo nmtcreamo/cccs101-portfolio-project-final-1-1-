@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookstore System Flowchart — CCCS 101 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+  <div class="portfolio-shell portfolio-shell--narrow">
+    <div class="notebook-binder-wrap">
+      <div class="binder-rings" aria-hidden="true">
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+      </div>
+
+      <div class="notebook notebook--rounded dot-paper">
+        <header class="mobile-header mobile-header--sub">
+          <div class="mobile-header-meta">
+            <span class="mono-sm text-muted uppercase">Project 01 · Borrow</span>
+            <a href="../projects.html" class="label-sm inline-link">&lt;- Gallery</a>
+          </div>
+          <nav aria-label="Project discussions navigation" class="mobile-nav">
+            <a href="project_borrow.html" aria-current="page" class="mobile-tab surface-secondary active">BORROW</a>
+            <a href="project_billing.html" class="mobile-tab surface-tertiary">BILLING</a>
+            <a href="project_conv.html" class="mobile-tab surface-primary-container">CONV</a>
+            <a href="project_git.html" class="mobile-tab surface-card">GIT</a>
+            <a href="project_can.html" class="mobile-tab surface-secondary">CAN</a>
+            <a href="project_cia_triad.html" class="mobile-tab surface-tertiary">CIA</a>
+          </nav>
+        </header>
+
+        <header class="desktop-header desktop-header--sub">
+          <p class="mono-md text-muted uppercase tracking-wide">SKETCHBOOK N° 03 · PROJECT DISCUSSION 01</p>
+          <a href="../projects.html" class="btn-pill btn-pill--dark">
+            &lt;- Back to Gallery
+          </a>
+        </header>
+
+        <main id="main-content" class="sketchbook-main">
+          <div>
+            <span class="section-kicker label-sm surface-secondary">Computational Thinking · Lab 2</span>
+            <h1 class="heading-page">
+              Laboratory Borrowing System
+            </h1>
+          </div>
+
+          <figure class="figure-box figure-box--card">
+            <div class="svg-scroll-wrap svg-scroll-wrap--low">
+              <svg viewBox="0 0 720 450" class="figure-svg" role="img" aria-label="System flowchart showing Borrow, Return, and Staff modules">
+                <defs>
+                  <marker id="arrow-borrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#3D342F"></path>
+                  </marker>
+                </defs>
+                <rect x="295" y="12" width="130" height="36" rx="18" fill="#FDFCF8" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="360" y="35" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="600" fill="#3D342F">START</text>
+                <line x1="360" y1="48" x2="360" y2="72" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+
+                <rect x="225" y="74" width="270" height="40" rx="8" fill="#F4F0E6" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="360" y="99" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="13" fill="#3D342F">Open System &amp; Display Main Menu</text>
+                <line x1="360" y1="114" x2="360" y2="140" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+
+                <rect x="255" y="142" width="210" height="34" rx="6" fill="#FDFCF8" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="360" y="164" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="13" font-weight="600" fill="#3D342F">Select Module</text>
+
+                <line x1="360" y1="176" x2="360" y2="194" stroke="#3D342F" stroke-width="2"></line>
+                <line x1="115" y1="194" x2="605" y2="194" stroke="#3D342F" stroke-width="2"></line>
+                <line x1="115" y1="194" x2="115" y2="216" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+                <line x1="360" y1="194" x2="360" y2="216" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+                <line x1="605" y1="194" x2="605" y2="216" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+
+                <rect x="20" y="218" width="190" height="86" rx="10" fill="#F7CC6B" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="115" y="242" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="600" fill="#3D342F">1. BORROW</text>
+                <text x="115" y="264" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="12" fill="#3D342F">Select available title</text>
+                <text x="115" y="284" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="12" fill="#3D342F">&amp; record checkout</text>
+
+                <rect x="265" y="218" width="190" height="86" rx="10" fill="#B5E2CB" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="360" y="242" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="600" fill="#3D342F">2. RETURN</text>
+                <text x="360" y="264" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="12" fill="#3D342F">Process returned item</text>
+                <text x="360" y="284" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="12" fill="#3D342F">&amp; close active record</text>
+
+                <rect x="510" y="218" width="190" height="86" rx="10" fill="#DFC7FA" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="605" y="242" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="600" fill="#3D342F">3. STAFF</text>
+                <text x="605" y="264" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="12" fill="#3D342F">Execute commands: read,</text>
+                <text x="605" y="284" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="12" fill="#3D342F">write &amp; manipulate data</text>
+
+                <line x1="115" y1="304" x2="115" y2="326" stroke="#3D342F" stroke-width="2"></line>
+                <line x1="360" y1="304" x2="360" y2="326" stroke="#3D342F" stroke-width="2"></line>
+                <line x1="605" y1="304" x2="605" y2="326" stroke="#3D342F" stroke-width="2"></line>
+                <line x1="115" y1="326" x2="605" y2="326" stroke="#3D342F" stroke-width="2"></line>
+                <line x1="360" y1="326" x2="360" y2="346" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+
+                <rect x="235" y="348" width="250" height="36" rx="8" fill="#F4F0E6" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="360" y="371" text-anchor="middle" font-family="Varela Round, sans-serif" font-size="13" fill="#3D342F">Validate &amp; Save Updated Records</text>
+                <line x1="360" y1="384" x2="360" y2="404" stroke="#3D342F" stroke-width="2" marker-end="url(#arrow-borrow)"></line>
+
+                <rect x="295" y="406" width="130" height="34" rx="17" fill="#FDFCF8" stroke="#3D342F" stroke-width="2"></rect>
+                <text x="360" y="428" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="14" font-weight="600" fill="#3D342F">END</text>
+              </svg>
+            </div>
+            <figcaption class="body-md text-muted">
+              End-to-end flowchart showcasing how the project operates across Borrow, Return, and Staff modules.
+            </figcaption>
+          </figure>
+
+          <section class="card card--lg surface-card">
+            <h2 class="heading-md">How the Project Functions</h2>
+            <p class="body-md">
+              The flowchart illustrates the architecture of the system I build. The system is organized around these main functionalities:
+            </p>
+            <ul class="bullet-list body-md">
+              <li><strong>Borrow:</strong> Guides borrowers through selecting available items, asked for their name and school Id, and then record their transaction.</li>
+              <li><strong>Return:</strong> Using the UID given in the Borrow function, the user can then return the item they borrow by first giving their UID, the name of the item they borrowed and the current condition of the item. </li>
+              <li><strong>Staff:</strong> Provides authorized staff members with full administrative commands to read, write, and manipulate system data. .</li>
+            </ul>
+            <p class="body-md text-muted">
+              <strong>What I learned:</strong> Separating front-facing Borrow and Return paths from administrative Staff commands clarifies access boundaries and keeps record updates consistent.
+            </p>
+          </section>
+        </main>
+
+        <footer class="notebook-footer">
+          <p class="label-sm"><a href="../projects.html" class="footer-link">&lt;- Gallery</a></p>
+          <p class="body-md">Xedric Angelo B. Pentecostes · CCCS 101</p>
+          <p class="label-sm"><a href="project_billing.html" class="footer-link">Billing -&gt;</a></p>
+        </footer>
+      </div>
+    </div>
+
+    <nav aria-label="Project discussion tabs" class="bookmark-tabs bookmark-tabs--sub">
+      <a href="project_borrow.html" aria-current="page" class="bookmark-tab surface-secondary active">
+        <span class="bookmark-tab-label">Borrow</span>
+      </a>
+      <a href="project_billing.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">Billing</span>
+      </a>
+      <a href="project_conv.html" class="bookmark-tab surface-primary-container">
+        <span class="bookmark-tab-label">Conv</span>
+      </a>
+      <a href="project_git.html" class="bookmark-tab surface-paper">
+        <span class="bookmark-tab-label">Git</span>
+      </a>
+      <a href="project_can.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">CAN</span>
+      </a>
+      <a href="project_cia_triad.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">CIA</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    document.addEventListener('keydown', function (e) {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') window.location.href = '../projects.html';
+      if (e.key === 'ArrowRight') window.location.href = 'project_billing.html';
+    });
+  </script>
+</body>
+</html>

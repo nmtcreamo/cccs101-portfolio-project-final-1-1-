@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Municipal Smart Water Tariff Billing — CCCS 101 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+  <div class="portfolio-shell portfolio-shell--narrow">
+    <div class="notebook-binder-wrap">
+      <div class="binder-rings" aria-hidden="true">
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+      </div>
+
+      <div class="notebook notebook--rounded dot-paper">
+        <header class="mobile-header mobile-header--sub">
+          <div class="mobile-header-meta">
+            <span class="mono-sm text-muted uppercase">Project 02 · Billing</span>
+            <a href="../projects.html" class="label-sm inline-link">&lt;- Gallery</a>
+          </div>
+          <nav aria-label="Project discussions navigation" class="mobile-nav">
+            <a href="project_borrow.html" class="mobile-tab surface-secondary">BORROW</a>
+            <a href="project_billing.html" aria-current="page" class="mobile-tab surface-tertiary active">BILLING</a>
+            <a href="project_conv.html" class="mobile-tab surface-primary-container">CONV</a>
+            <a href="project_git.html" class="mobile-tab surface-card">GIT</a>
+            <a href="project_can.html" class="mobile-tab surface-secondary">CAN</a>
+            <a href="project_cia_triad.html" class="mobile-tab surface-tertiary">CIA</a>
+          </nav>
+        </header>
+
+        <header class="desktop-header desktop-header--sub">
+          <p class="mono-md text-muted uppercase tracking-wide">SKETCHBOOK N° 03 · PROJECT DISCUSSION 02</p>
+          <a href="../projects.html" class="btn-pill btn-pill--dark">
+            &lt;- Back to Gallery
+          </a>
+        </header>
+
+        <main id="main-content" class="sketchbook-main">
+          <div>
+            <span class="section-kicker label-sm surface-tertiary">Pseudocode &amp; Tiered Logic · Lab 2</span>
+            <h1 class="heading-page">
+              Municipal Smart Water Tariff Billing System
+            </h1>
+          </div>
+
+          <pre class="code-block code-block--card"><code>ALGORITHM MUNICIPAL SMART WATER TARIFF BILLING SYSTEM
+BEGIN
+  OUTPUT "====SMART WATER TARIFF BILL SYSTEM ===="
+  SET BASE_FEE &lt;- 120.00
+  SET FEE_M3 &lt;- 10
+  SET EV_VAL &lt;- 35.00
+  SET T1TH &lt;- 10
+  SET T2TH &lt;- 20
+  SET T3TH &lt;- 35
+  SET BILL_T1 &lt;- 18.50
+  SET BILL_T2 &lt;- 24.00
+  SET BILL_T3 &lt;- 32.00
+  PROMPT "Enter the total value of m³ consumed"
+  INPUT CONSUMPTION
+  PROMPT "Is the account holder a Senior Citizen(True/False))"
+  INPUT SENIOR
+  IF CONSUMPTION &lt;= T1TH THEN
+    SET RESULT_TIER1 &lt;- 0
+    SET RESULT_TIER2 &lt;- 0
+    SET RESULT_TIER3 &lt;- 0
+  ELSE IF CONSUMPTION &lt;= T2TH THEN
+    SET RESULT_TIER1 &lt;- CONSUMPTION - T1TH
+    SET RESULT_TIER2 &lt;- 0
+    SET RESULT_TIER3 &lt;- 0
+  ELSE IF CONSUMPTION &lt;= T3TH THEN
+    SET RESULT_TIER1 &lt;- T2TH - T1TH
+    SET RESULT_TIER2 &lt;- CONSUMPTION - T2TH
+    SET RESULT_TIER3 &lt;- 0
+  ELSE THEN
+    SET RESULT_TIER1 &lt;- T2TH - T1TH
+    SET RESULT_TIER2 &lt;- T3TH - T2TH
+    SET RESULT_TIER3 &lt;- CONSUMPTION - T3TH
+  ENDIF
+  SET VOLUMETRIC &lt;- (RESULT_TIER1 * BILL_T1) + (RESULT_TIER2 * BILL_T2) + (RESULT_TIER3 * BILL_T3)
+  SET CALC_CM_BILL &lt;- VOLUMETRIC + BASE_FEE
+  IF SENIOR == "True" THEN
+    SET DISCOUNT &lt;- CALC_CM_BILL * 0.05
+    SET DS_RESULT &lt;- CALC_CM_BILL - DISCOUNT
+  ELSE
+    SET DISCOUNT &lt;- 0.00
+    SET DS_RESULT &lt;- CALC_CM_BILL
+  ENDIF
+  SET FINAL_BILL &lt;- DS_RESULT + EV_VAL
+  DISPLAY "=== WATER BILL SUMMARY ==="
+  DISPLAY "Volumetric Charge: ", VOLUMETRIC
+  DISPLAY "Consumption Bill: ", CALC_CM_BILL
+  DISPLAY "Senior Citizen Discount: ", DISCOUNT
+  DISPLAY "FINAL BILL: ", DS_RESULT
+END</code></pre>
+
+          <section class="card card--lg surface-card">
+            <h2 class="heading-md">Algorithm Discussion</h2>
+            <p class="body-md">
+              <strong>What this Algorithm do</strong> The program calculates a household water bill based on its monthly water consumption. It determines the applicable charges using a tiered pricing system, add the base fee and environmental fee, and applies 5% to senior citizen. It then display the calculated  charge, discount, and total bill. This then allow the user to easily understand how much they need to pay based on their water consumption.
+            </p>
+          </section>
+        </main>
+
+        <footer class="notebook-footer">
+          <p class="label-sm"><a href="project_borrow.html" class="footer-link">&lt;- Borrow</a></p>
+          <p class="body-md">Xedric Angelo B. Pentecostes · CCCS 101</p>
+          <p class="label-sm"><a href="project_conv.html" class="footer-link">Conv -&gt;</a></p>
+        </footer>
+      </div>
+    </div>
+
+    <nav aria-label="Project discussion tabs" class="bookmark-tabs bookmark-tabs--sub">
+      <a href="project_borrow.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">Borrow</span>
+      </a>
+      <a href="project_billing.html" aria-current="page" class="bookmark-tab surface-tertiary active">
+        <span class="bookmark-tab-label">Billing</span>
+      </a>
+      <a href="project_conv.html" class="bookmark-tab surface-primary-container">
+        <span class="bookmark-tab-label">Conv</span>
+      </a>
+      <a href="project_git.html" class="bookmark-tab surface-paper">
+        <span class="bookmark-tab-label">Git</span>
+      </a>
+      <a href="project_can.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">CAN</span>
+      </a>
+      <a href="project_cia_triad.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">CIA</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    document.addEventListener('keydown', function (e) {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') window.location.href = 'project_borrow.html';
+      if (e.key === 'ArrowRight') window.location.href = 'project_conv.html';
+    });
+  </script>
+</body>
+</html>

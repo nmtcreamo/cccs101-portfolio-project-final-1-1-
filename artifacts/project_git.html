@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Repository &amp; CLI Setup — CCCS 101 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+  <div class="portfolio-shell portfolio-shell--narrow">
+    <div class="notebook-binder-wrap">
+      <div class="binder-rings" aria-hidden="true">
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+      </div>
+
+      <div class="notebook notebook--rounded dot-paper">
+        <header class="mobile-header mobile-header--sub">
+          <div class="mobile-header-meta">
+            <span class="mono-sm text-muted uppercase">Project 04 · Git</span>
+            <a href="../projects.html" class="label-sm inline-link">&lt;- Gallery</a>
+          </div>
+          <nav aria-label="Project discussions navigation" class="mobile-nav">
+            <a href="project_borrow.html" class="mobile-tab surface-secondary">BORROW</a>
+            <a href="project_billing.html" class="mobile-tab surface-tertiary">BILLING</a>
+            <a href="project_conv.html" class="mobile-tab surface-primary-container">CONV</a>
+            <a href="project_git.html" aria-current="page" class="mobile-tab surface-card active">GIT</a>
+            <a href="project_can.html" class="mobile-tab surface-secondary">CAN</a>
+            <a href="project_cia_triad.html" class="mobile-tab surface-tertiary">CIA</a>
+          </nav>
+        </header>
+
+        <header class="desktop-header desktop-header--sub">
+          <p class="mono-md text-muted uppercase tracking-wide">SKETCHBOOK N° 03 · PROJECT DISCUSSION 04</p>
+          <a href="../projects.html" class="btn-pill btn-pill--dark">
+            &lt;- Back to Gallery
+          </a>
+        </header>
+
+        <main id="main-content" class="sketchbook-main">
+          <div>
+            <span class="section-kicker label-sm surface-card badge">Version Control · Lab 4</span>
+            <h1 class="heading-page">
+              Git Repository &amp; CLI Setup
+            </h1>
+          </div>
+
+          <pre class="code-block code-block--card"><code>$ mkdir -p cccs101-portfolio/css
+$ cd cccs101-portfolio
+$ git init &amp;&amp; git branch -M main
+$ git add index.html css/styles.css
+$ git commit -m "feat: add portfolio shell"
+$ git tag -a v1.0 -m "Release v1.0"</code></pre>
+
+          <section class="card card--lg surface-card">
+            <h2 class="heading-md">Workflow &amp; Commit Discipline</h2>
+            <p class="body-md">
+              <strong>What I did:</strong> Initialized the portfolio repository from the Bash terminal, organized project directories for HTML and unified CSS files, and practiced writing clear, conventional commits and release tags.
+            </p>
+            <p class="body-md text-muted">
+              <strong>What I learned:</strong> Small, focused commits make it much faster to trace which change introduced a CSS layout bug and allow safe experimentation without losing working milestones.
+            </p>
+          </section>
+        </main>
+
+        <footer class="notebook-footer">
+          <p class="label-sm"><a href="project_conv.html" class="footer-link">&lt;- Conv</a></p>
+          <p class="body-md">Xedric Angelo B. Pentecostes · CCCS 101</p>
+          <p class="label-sm"><a href="project_can.html" class="footer-link">CAN -&gt;</a></p>
+        </footer>
+      </div>
+    </div>
+
+    <nav aria-label="Project discussion tabs" class="bookmark-tabs bookmark-tabs--sub">
+      <a href="project_borrow.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">Borrow</span>
+      </a>
+      <a href="project_billing.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">Billing</span>
+      </a>
+      <a href="project_conv.html" class="bookmark-tab surface-primary-container">
+        <span class="bookmark-tab-label">Conv</span>
+      </a>
+      <a href="project_git.html" aria-current="page" class="bookmark-tab surface-paper active">
+        <span class="bookmark-tab-label">Git</span>
+      </a>
+      <a href="project_can.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">CAN</span>
+      </a>
+      <a href="project_cia_triad.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">CIA</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    document.addEventListener('keydown', function (e) {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') window.location.href = 'project_conv.html';
+      if (e.key === 'ArrowRight') window.location.href = 'project_can.html';
+    });
+  </script>
+</body>
+</html>

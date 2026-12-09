@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8-Bit Two's Complement — CCCS 101 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&amp;family=Varela+Round&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link sr-only">Skip to main content</a>
+
+  <div class="portfolio-shell portfolio-shell--narrow">
+    <div class="notebook-binder-wrap">
+      <div class="binder-rings" aria-hidden="true">
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+        <span class="binder-ring"></span>
+      </div>
+
+      <div class="notebook notebook--rounded dot-paper">
+        <header class="mobile-header mobile-header--sub">
+          <div class="mobile-header-meta">
+            <span class="mono-sm text-muted uppercase">Project 03 · Conv</span>
+            <a href="../projects.html" class="label-sm inline-link">&lt;- Gallery</a>
+          </div>
+          <nav aria-label="Project discussions navigation" class="mobile-nav">
+            <a href="project_borrow.html" class="mobile-tab surface-secondary">BORROW</a>
+            <a href="project_billing.html" class="mobile-tab surface-tertiary">BILLING</a>
+            <a href="project_conv.html" aria-current="page" class="mobile-tab surface-primary-container active">CONV</a>
+            <a href="project_git.html" class="mobile-tab surface-card">GIT</a>
+            <a href="project_can.html" class="mobile-tab surface-secondary">CAN</a>
+            <a href="project_cia_triad.html" class="mobile-tab surface-tertiary">CIA</a>
+          </nav>
+        </header>
+
+        <header class="desktop-header desktop-header--sub">
+          <p class="mono-md text-muted uppercase tracking-wide">SKETCHBOOK N° 03 · PROJECT DISCUSSION 03</p>
+          <a href="../projects.html" class="btn-pill btn-pill--dark">
+            &lt;- Back to Gallery
+          </a>
+        </header>
+
+        <main id="main-content" class="sketchbook-main">
+          <div>
+            <span class="section-kicker label-sm surface-primary-container">Data Representation · Lab 1</span>
+            <h1 class="heading-page">
+              8-Bit Two&#39;s Complement &amp; Binary Arithmetic
+            </h1>
+          </div>
+
+          <figure class="figure-box figure-box--card">
+            <div class="binary-grid binary-grid--1col">
+              <div class="bit-cell bit-cell--low">+42: 0010 1010</div>
+              <div class="bit-cell bit-cell--low">Invert: 1101 0101</div>
+              <div class="bit-cell bit-cell--low">Add 1: + 0000 0001</div>
+              <div class="bit-cell bit-cell--low bit-cell--result">-42: 1101 0110</div>
+            </div>
+            <figcaption class="body-md text-muted">
+              Bit inversion and right-to-left carry addition converting +42 into signed 8-bit two&#39;s complement.
+            </figcaption>
+          </figure>
+
+          <section class="card card--lg surface-card">
+            <h2 class="heading-md">Carry Bits &amp; Input Validation</h2>
+            <p class="body-md">
+              Binary addition propagates carry bits from right to left across fixed bit widths, while variables and conditional statements enforce data integrity by checking that a binary input contains only <code class="inline-code">0</code>s and <code class="inline-code">1</code>s, has exactly 8 bits, and falls within the signed 8-bit range (<code class="inline-code">-128</code> to <code class="inline-code">127</code>).
+            </p>
+            <ul class="bullet-list body-md text-muted">
+              <li><strong>Character check:</strong> Conditional loops verify every character is either <code class="inline-code">0</code> or <code class="inline-code">1</code>.</li>
+              <li><strong>Bit-width check:</strong> Length validation confirms the string has exactly 8 bits before conversion.</li>
+              <li><strong>Range check:</strong> Bounds checks ensure signed values stay within <code class="inline-code">-128</code> to <code class="inline-code">127</code> for reliable input handling.</li>
+            </ul>
+          </section>
+        </main>
+
+        <footer class="notebook-footer">
+          <p class="label-sm"><a href="project_billing.html" class="footer-link">&lt;- Billing</a></p>
+          <p class="body-md">Xedric Angelo B. Pentecostes · CCCS 101</p>
+          <p class="label-sm"><a href="project_git.html" class="footer-link">Git -&gt;</a></p>
+        </footer>
+      </div>
+    </div>
+
+    <nav aria-label="Project discussion tabs" class="bookmark-tabs bookmark-tabs--sub">
+      <a href="project_borrow.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">Borrow</span>
+      </a>
+      <a href="project_billing.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">Billing</span>
+      </a>
+      <a href="project_conv.html" aria-current="page" class="bookmark-tab surface-primary-container active">
+        <span class="bookmark-tab-label">Conv</span>
+      </a>
+      <a href="project_git.html" class="bookmark-tab surface-paper">
+        <span class="bookmark-tab-label">Git</span>
+      </a>
+      <a href="project_can.html" class="bookmark-tab surface-secondary">
+        <span class="bookmark-tab-label">CAN</span>
+      </a>
+      <a href="project_cia_triad.html" class="bookmark-tab surface-tertiary">
+        <span class="bookmark-tab-label">CIA</span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    document.addEventListener('keydown', function (e) {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') window.location.href = 'project_billing.html';
+      if (e.key === 'ArrowRight') window.location.href = 'project_git.html';
+    });
+  </script>
+</body>
+</html>
